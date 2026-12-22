@@ -1,0 +1,5 @@
+Dec 18 10:01:12 server sshd: Accepted password for user1
+Dec 18 10:03:44 server sshd: Failed password for admin
+Dec 18 10:04:02 server sshd: Failed password for admin
+Dec 18 10:06:15 server sshd: Accepted password for user2
+Dec 18 10:08:31 server sshd: Failed password for guest

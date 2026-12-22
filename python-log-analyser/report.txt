@@ -1,0 +1,10 @@
+=== AUTHENTICATION REPORT ===
+Total events: 5
+Failed attempts: 3
+Successful attempts: 2
+
+Failed attempts by username:
+admin: 2
+guest: 1
+
+Most failed attempts: admin (2)
