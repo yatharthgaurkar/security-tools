@@ -15,34 +15,6 @@ This repository provides a centralized place for tools that help with:
 - Security monitoring and log analysis
 - Defensive automation
 
-## Tool Categories
-
-| Category | Examples |
-| --- | --- |
-| Reconnaissance | Subdomain discovery, port scanning, service identification |
-| Vulnerability assessment | CVE lookup, misconfiguration detection, dependency scanning |
-| Web security | HTTP analysis, TLS checks, request inspection, OWASP testing |
-| Password security | Password policy auditing, hash analysis, controlled cracking exercises |
-| Forensics | File metadata extraction, timeline generation, log parsing |
-| Incident response | IOC extraction, endpoint inspection, evidence collection |
-| Defensive automation | Report generation, alert enrichment, security workflow scripts |
-
-## Repository Structure
-
-Tools should be organized by category, for example:
-
-```text
-security-tools/
-├── reconnaissance/
-├── vulnerability-assessment/
-├── web-security/
-├── forensics/
-├── incident-response/
-└── README.md
-```
-
-Each tool may include its own README with setup instructions, usage examples, requirements, and expected output.
-
 ## Usage
 
 Only run these tools against systems and data that you own or are explicitly authorized to assess.
